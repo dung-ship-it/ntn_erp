@@ -191,7 +191,7 @@ $loai_map = ['lam_viec'=>'Làm việc','nghi_phep'=>'Nghỉ phép','nghi_le'=>'N
         </thead>
         <tbody>
           <?php foreach ($tongHop as $row): ?>
-          <tr <?= $nv_id_filter && $nv_id_filter == $row['ma_nv'] ? 'class="table-warning"' : '' ?>>
+          <tr <?= $nv_id_filter && $nv_id_filter === (int)$row['id'] ? 'class="table-warning"' : '' ?>>
             <td><?= htmlspecialchars($row['ma_nv']) ?></td>
             <td><?= htmlspecialchars($row['ho_ten']) ?></td>
             <td class="text-end"><?= number_format((float)$row['ngay_cong'], 1) ?></td>
